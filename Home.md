@@ -1,5 +1,3 @@
-# cd /usr/local/src
-
 # wget https://github.com/hadess/rtl8723bs/archive/master.zip
 
     Make the module
